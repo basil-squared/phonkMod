@@ -1,0 +1,11 @@
+{
+  "id": "phonkmod",
+  "name": "Phonk Mod",
+  "author": "basil-squared",
+  "description": "'Enhance' your game with wonderful sights and sounds",
+  "prefix": "pm",
+  "badge_colour": "000000",
+  "dependencies": ["Steamodded (>=1.0.0~BETA-0711a)"],
+  "main_file": "main.lua",
+  "version": "0.67.41"
+}
